@@ -1,6 +1,0 @@
-gTTS
-Pillow
-moviepy==1.0.3
-google-api-python-client
-google-auth-oauthlib
-imageio-ffmpeg
